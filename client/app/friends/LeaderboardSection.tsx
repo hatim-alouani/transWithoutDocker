@@ -54,7 +54,7 @@ const LeaderboardSection = () => {
   if (loading) return <Loading />;
 
   return (
-   <div className="w-full max-w-7xl p-2 relative flex flex-col h-screen max-h-screen">
+   <div className="w-full max-w-[100rem] p-2 relative flex flex-col h-screen max-h-screen">
       <BottomButtons
         onAddFriends={() => setShowAddFriends(true)}
         onRequests={() => setShowRequests(true)}

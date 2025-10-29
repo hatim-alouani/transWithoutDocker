@@ -7,9 +7,9 @@ type UserType = {
   name: string;
   level: number;
   status: string;
-  totalGames: number;
-  wins: number;
-  loss: number;
+  games: number;
+  win: number;
+  lose: number;
   is_favorite?: boolean;
 };
 
@@ -30,7 +30,6 @@ export default function UserInfo({
       return favB - favA; // Favorites first
     });
   };
-
 
   const handleToggleFavorite = async () => {
     if (!currentUser) return;
@@ -129,15 +128,15 @@ export default function UserInfo({
       <div className="flex items-center gap-6">
         <div className="flex items-center gap-2">
           <Gamepad2 className="w-5 h-5 text-white" />
-          <span className="text-white text-sm">{user.totalGames || 0}</span>
+          <span className="text-white text-sm">{user.games || 0}</span>
         </div>
         <div className="flex items-center gap-2">
           <Trophy className="w-5 h-5 text-white" />
-          <span className="text-white text-sm">{user.wins || 0}</span>
+          <span className="text-white text-sm">{user.win || 0}</span>
         </div>
         <div className="flex items-center gap-2">
           <TrendingDown className="w-5 h-5 text-white" />
-          <span className="text-white text-sm">{user.loss || 0}</span>
+          <span className="text-white text-sm">{user.lose || 0}</span>
         </div>
 
         <button

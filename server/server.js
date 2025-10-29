@@ -33,7 +33,10 @@ db.serialize(() => {
 		email TEXT UNIQUE,
 		password TEXT,
 		picture TEXT,
-		gold INTEGER DEFAULT 0,
+		gold INTEGER DEFAULT 300,
+		games INTEGER DEFAULT 10,
+		win INTEGER DEFAULT 6,
+		lose INTEGER DEFAULT 4,
 		created_at DATETIME DEFAULT CURRENT_TIMESTAMP
 	  );
 	`);

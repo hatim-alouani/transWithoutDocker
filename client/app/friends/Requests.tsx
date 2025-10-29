@@ -108,8 +108,7 @@ export default function Requests({
                   <div className="w-10 h-10 rounded-full bg-gray-700 overflow-hidden">
                     <img
                       src={
-                        request.picture ||
-                        `https://api.dicebear.com/7.x/avataaars/svg?seed=${request.name}`
+                        request.picture
                       }
                       alt={request.name}
                       className="w-full h-full object-cover"
